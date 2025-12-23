@@ -1,0 +1,16 @@
+[project]
+name = "mynext-e2e-http-server"
+version = "1.0.0"
+description = "E2E HTTP server repository for platform evaluation testing"
+requires-python = ">=3.12"
+
+[project.optional-dependencies]
+dev = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
